@@ -1,0 +1,246 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>www.furrycostume.com</title>
+    <link rel="stylesheet" href="assets/style.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/bootstrap-3.3.7/dist/css/bootstrap.min.css" type="text/css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+    <!---navbar Start-->
+        <nav class="navbar">
+    <a href="#" class="logo"><img src="assets/images/logo.png" alt=""></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#">Shop</a></li>
+      <li><a href="#">Gallery</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+    <!--navbar end-->
+
+   <!--payment form start-->
+<div class="payment-container">
+
+  <div class="order-summary">
+    <h2>Your Order</h2>
+    <div class="order-item">
+      <img src="assets/images/p1.jpeg" alt="Product Image">
+      <div class="order-details">
+        <h3>Black Arabic Aura Watch</h3>
+        <p class="price">Rs. 670</p>
+      </div>
+    </div>
+    <hr>
+    <div class="total">
+      <span>Total:</span>
+      <strong>Rs. 670</strong>
+    </div>
+  </div>
+
+  <div class="payment-form">
+    <h2>Product Details</h2>
+
+    <form>
+      <label>Product Name:</label>
+      <input type="text" id="productName" value="Black Arabic Aura Watch" readonly>
+      <label>Price:</label>
+      <input type="text" id="productPrice" value="Rs. 670" readonly>
+
+      <label>Size:</label>
+      <div class="size-options">
+        <label class="size-option">
+          <input type="radio" name="size" value="S" required>
+          <span>S</span>
+        </label>
+        <label class="size-option">
+          <input type="radio" name="size" value="M">
+          <span>M</span>
+        </label>
+        <label class="size-option">
+          <input type="radio" name="size" value="L">
+          <span>L</span>
+        </label>
+        <label class="size-option">
+          <input type="radio" name="size" value="XL">
+          <span>XL</span>
+        </label>
+      </div>
+
+      <h2>Payment Details</h2>
+
+      <label>Full Name:</label>
+      <input type="text" placeholder="Enter your full name" required>
+
+      <label>Email Address:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Phone Number:</label>
+      <input type="tel" placeholder="03xx-xxxxxxx" required>
+
+      <label>Address:</label>
+      <textarea rows="3" placeholder="Enter your full address" required></textarea>
+
+      <label>Payment Method:</label>
+      <div class="payment-options">
+        <label class="payment-option">
+          <input type="radio" name="payment" id="paypalOption" value="PayPal" >
+          <img src="assets/images/paypal.png" alt="PayPal">
+          <span>Pay with PayPal</span>
+        </label>
+      </div>
+
+      <button type="submit" class="confirm-btn">Confirm Payment</button>
+    </form>
+  </div>
+</div>
+<!--payment form end-->
+
+<!-- 🪟 PayPal QR Popup -->
+<div class="popup-overlay" id="paypalPopup">
+  <div class="popup-box">
+    <span class="close-btn" id="closePopup">&times;</span>
+    <h3>Scan & Pay with PayPal</h3>
+    <img src="assets/images/QR payment.jfif" alt="PayPal QR Code">
+  </div>
+</div>
+<!-- 🪟 PayPal QR Popup  end-->
+
+<!-- Success Popup -->
+<div class="success-overlay" id="successPopup">
+  <div class="success-box">
+    <span class="success-close" id="closeSuccess">&times;</span>
+    <h3> Your order has been placed!</h3>
+    <p>Thank you for shopping with us.</p>
+  </div>
+</div>
+<!-- Success Popup End -->
+
+    <!--footer start-->
+    <footer class="footer">
+  <div class="footer-container">
+    
+    <div class="footer-section about">
+      <h2>About Us</h2>
+      <p>We create handcrafted fursuits made with love and precision. Our passion is bringing characters to life through creativity and craftsmanship.</p>
+    </div>
+
+    <div class="footer-section links">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section contact">
+      <h2>Contact</h2>
+      <p><strong>Address:</strong> 123 Furry Lane, Wonderland</p>
+      <p><strong>Phone:</strong> +1 (555) 123-4567</p>
+      <p><strong>Email:</strong> hello@fursuitcrafts.com</p>
+    </div>
+
+    <div class="footer-section social">
+      <h2>Follow Us</h2>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> FursuitCrafts. All Rights Reserved.</p>
+  </div>
+</footer>
+    <!--footer end-->
+
+    </div><!--container end-->
+
+    <!--js link-->
+     <script src="https://code.jquery.com/jquery-3.4.1.slim.min.js" integrity="sha384-J6qa4849blE2+poT4WnyKhv5vZF5SrPo0iEjwBvKU7imGFAV0wwj1yYfoRSJoZ+n" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/js/bootstrap.min.js" integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6" crossorigin="anonymous"></script>
+    <script src="assets/index.js"></script>
+
+</body>
+<script>
+  //payment method page
+  const params = new URLSearchParams(window.location.search);
+
+  const name = params.get("name");
+  const price = params.get("price");
+  const image = params.get("image");
+
+  if (name && price && image) {
+    document.querySelector(".order-item img").src = image;
+    document.querySelector(".order-details h3").textContent = name;
+    document.querySelector(".order-details .price").textContent = price;
+    document.querySelector(".total strong").textContent = price;
+    document.querySelector('#productName').value = name;
+    document.querySelector('#productPrice').value = price; // 👈 new line
+  }
+
+//paypal popup
+  const paypalOption = document.getElementById('paypalOption');
+  const popup = document.getElementById('paypalPopup');
+  const closeBtn = document.getElementById('closePopup');
+
+  paypalOption.addEventListener('change', () => {
+    if (paypalOption.checked) {
+      popup.style.display = 'flex';
+    }
+  });
+
+  closeBtn.addEventListener('click', () => {
+    popup.style.display = 'none';
+    paypalOption.checked = false;
+  });
+
+  popup.addEventListener('click', (e) => {
+    if (e.target === popup) {
+      popup.style.display = 'none';
+      paypalOption.checked = false;
+    }
+  });
+  // Show success popup
+   const form = document.querySelector('.payment-form form');
+  const confirmBtn = document.querySelector('.confirm-btn');
+  const successPopup = document.getElementById('successPopup');
+  const closeSuccess = document.getElementById('closeSuccess');
+
+  confirmBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+
+    if (form.checkValidity()) {
+      successPopup.style.display = 'flex';
+
+      setTimeout(() => {
+        successPopup.style.display = 'none';
+        form.reset(); 
+      }, 3000);
+    } else {
+
+      form.reportValidity();
+    }
+  });
+
+  closeSuccess.addEventListener('click', () => {
+    successPopup.style.display = 'none';
+  });
+
+  successPopup.addEventListener('click', (e) => {
+    if (e.target === successPopup) {
+      successPopup.style.display = 'none';
+    }
+  });
+</script>
+</html>
